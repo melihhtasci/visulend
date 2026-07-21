@@ -1,0 +1,8 @@
+cli-java/target/
+cli-java/dependency-reduced-pom.xml
+cli-dotnet/bin/
+cli-dotnet/obj/
+web/node_modules/
+web/dist/
+web/data/
+.DS_Store
